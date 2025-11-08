@@ -1,0 +1,7 @@
+-r requirements.txt
+pytest>=7.4
+ruff>=0.6
+black>=24.3
+pre-commit>=3.7
+hypothesis>=6.0
+mypy>=1.8

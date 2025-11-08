@@ -1,0 +1,58 @@
+# ----------------------------
+# OS / Editor Artifacts
+# ----------------------------
+.DS_Store
+Thumbs.db
+.vscode/*
+.idea/
+*.swp
+
+# ----------------------------
+# Python Bytecode / Caches
+# ----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ----------------------------
+# Virtual Environments
+# ----------------------------
+.venv/
+venv/
+.env/
+env/
+
+# ----------------------------
+# Testing / Coverage
+# ----------------------------
+.pytest_cache/
+.mypy_cache/
+coverage.xml
+htmlcov/
+.cache/
+
+# ----------------------------
+# Build / Packaging Artifacts
+# ----------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+*.spec
+
+# ----------------------------
+# Notebooks / Data
+# ----------------------------
+.ipynb_checkpoints/
+data/*.csv
+data/*.xlsx
+data/*.parquet
+data/*.pkl
+
+# ----------------------------
+# Logs / Temp Files
+# ----------------------------
+*.log
+*.tmp
+*.bak
